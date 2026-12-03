@@ -11,6 +11,18 @@
 
 
 
+## 界面截图
+
+![代理列表](assets/screenshots/proxy__table__zh.png)
+
+![添加代理](assets/screenshots/proxy__add-form__zh.png)
+
+![批量导入](assets/screenshots/proxy__bulk-import__zh.png)
+
+![代理绑定](assets/screenshots/proxy__binding__zh.png)
+
+![检查设置](assets/screenshots/proxy__check-settings__zh.png)
+
 ## 模块简介
 
 | 参数 | 内容 |
